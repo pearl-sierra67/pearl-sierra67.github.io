@@ -1,0 +1,1045 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51成年人漫画_成人漫画在线阅读平台_都市情感漫画推荐</title>
+<meta name="description" content="51成年人漫画是面向成年读者的原创漫画阅读平台，汇集都市情感、职场成长与悬疑故事，提供高清在线漫画、作者专栏与读者社区。">
+<meta name="keywords" content="51成年人漫画,成人漫画,都市情感漫画,漫画在线阅读">
+<link rel="canonical" href="https://www.example.com/51chengrenmanhua">
+<meta property="og:title" content="51成年人漫画_成人漫画在线阅读平台_都市情感漫画推荐">
+<meta property="og:description" content="51成年人漫画是面向成年读者的原创漫画阅读平台，汇集都市情感、职场成长与悬疑故事。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "51成年人漫画",
+  "alternateName": "51成年人漫画平台",
+  "description": "面向成年读者的原创漫画在线阅读平台，主打都市情感与职场成长题材。",
+  "url": "https://www.example.com/51chengrenmanhua",
+  "logo": "https://www.example.com/logo.png",
+  "sameAs": ["https://www.example.com/community"]
+}
+</script>
+<style>
+:root{
+  --brand:#2b4a80;          /* 主色 深蓝 */
+  --brand-light:#4a6fa5;
+  --brand-dark:#1d3358;
+  --accent:#d4682f;         /* 点缀 暖橙 */
+  --accent-soft:#f6e3d5;
+  --ink:#1e2430;
+  --gray-1:#4a5468;
+  --gray-2:#7c879b;
+  --line:#dde3ee;
+  --bg:#f4f6fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(30,36,48,.08);
+  --shadow-hover:0 14px 34px rgba(30,36,48,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;transition:color .2s;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:92%;max-width:1180px;margin:0 auto;}
+h1,h2,h3,h4{line-height:1.35;color:var(--brand-dark);}
+h1{font-size:clamp(1.6rem,4vw,2.4rem);}
+h2{font-size:clamp(1.35rem,2.8vw,1.9rem);margin-bottom:.6rem;}
+h3{font-size:1.12rem;}
+p{color:var(--gray-1);}
+
+/* ===== 顶部导航 ===== */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0;gap:1rem;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand-dark);letter-spacing:.5px;}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+  flex:0 0 auto;box-shadow:0 4px 12px rgba(43,74,128,.3);
+}
+nav.mainnav ul{display:flex;gap:.35rem;list-style:none;align-items:center;}
+nav.mainnav a{
+  display:inline-block;padding:.45rem .8rem;border-radius:9px;
+  font-size:.94rem;color:var(--gray-1);font-weight:500;
+}
+nav.mainnav a:hover,nav.mainnav a.active{background:var(--accent-soft);color:var(--accent);}
+.nav-tools{display:flex;align-items:center;gap:.5rem;}
+.btn{
+  cursor:pointer;border:none;font-family:inherit;font-size:.92rem;
+  padding:.55rem 1.1rem;border-radius:10px;font-weight:600;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 5px 14px rgba(43,74,128,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand-light);}
+.btn-ghost:hover{background:var(--brand);color:#fff;}
+.menu-toggle{display:none;background:none;border:1.5px solid var(--line);border-radius:9px;padding:.42rem .6rem;font-size:1.1rem;color:var(--brand-dark);cursor:pointer;}
+
+/* ===== 首屏 Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1d3358 0%,#2b4a80 55%,#3f6398 100%);
+  color:#eef2f9;padding:clamp(3rem,7vw,5.4rem) 0 clamp(2.6rem,6vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-80px;width:420px;height:420px;
+  background:radial-gradient(circle,rgba(212,104,47,.35),transparent 68%);
+  border-radius:50%;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;
+  position:relative;z-index:2;
+}
+.hero h1{color:#fff;margin-bottom:1rem;}
+.hero .lead{color:#d7e0ef;font-size:1.05rem;max-width:34rem;margin-bottom:1.6rem;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem;}
+.hero-tags span{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;color:#e6edf8;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.hero-actions .btn-primary{background:var(--accent);box-shadow:0 6px 18px rgba(212,104,47,.4);}
+.hero-actions .btn-primary:hover{background:#b9541f;}
+.hero-actions .btn-ghost{color:#fff;border-color:rgba(255,255,255,.6);}
+.hero-actions .btn-ghost:hover{background:#fff;color:var(--brand-dark);}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-card .cap{padding:.8rem .3rem .2rem;font-size:.88rem;color:#e2e9f4;}
+.hero-card .cap strong{color:#fff;display:block;margin-bottom:.15rem;}
+
+/* ===== 通用 section ===== */
+section.block{padding:clamp(2.6rem,6vw,4.4rem) 0;}
+.sec-head{max-width:46rem;margin-bottom:2rem;}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;font-weight:700;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.sec-head p{margin-top:.5rem;}
+
+/* ===== 数据条 ===== */
+.stats{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.6rem;margin-top:-3rem;position:relative;z-index:5;}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stats-grid .num{font-size:clamp(1.4rem,3vw,2rem);font-weight:800;color:var(--brand);}
+.stats-grid .lbl{font-size:.85rem;color:var(--gray-2);}
+
+/* ===== 卡片网格 ===== */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease;border:1px solid transparent;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#e6ecf7;}
+.card .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card .badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(43,74,128,.92);
+  color:#fff;font-size:.74rem;padding:.2rem .6rem;border-radius:6px;letter-spacing:.5px;
+}
+.card .badge.orange{background:rgba(212,104,47,.94);}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.45rem;}
+.card-body p{font-size:.92rem;flex:1;}
+.meta{display:flex;gap:.8rem;font-size:.8rem;color:var(--gray-2);margin-top:.85rem;flex-wrap:wrap;}
+
+/* ===== 筛选 + 搜索 ===== */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:1rem 1.15rem;margin-bottom:1.8rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  cursor:pointer;border:1.5px solid var(--line);background:#fff;border-radius:999px;
+  padding:.34rem .95rem;font-size:.86rem;color:var(--gray-1);font-family:inherit;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.searchbox{position:relative;display:flex;align-items:center;}
+.searchbox input{
+  font-family:inherit;font-size:.9rem;padding:.5rem .9rem .5rem 2.1rem;
+  border:1.5px solid var(--line);border-radius:10px;width:230px;max-width:60vw;
+  transition:border-color .2s;
+}
+.searchbox input:focus{border-color:var(--brand-light);outline:none;}
+.searchbox::before{
+  content:"⌕";position:absolute;left:.7rem;font-size:1.15rem;color:var(--gray-2);line-height:1;
+}
+.empty-tip{display:none;text-align:center;padding:2rem;color:var(--gray-2);font-size:.95rem;}
+
+/* ===== 专题（左右图文） ===== */
+.feature{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+  background:var(--card);border-radius:18px;box-shadow:var(--shadow);
+  padding:clamp(1.2rem,3vw,2.2rem);overflow:hidden;
+}
+.feature img{border-radius:14px;width:100%;aspect-ratio:6/5;object-fit:cover;}
+.feature .tag{display:inline-block;background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:.8rem;padding:.25rem .75rem;border-radius:999px;margin-bottom:.8rem;}
+.feature h3{font-size:clamp(1.2rem,2.4vw,1.6rem);margin-bottom:.7rem;}
+.feature ul{margin:1rem 0 0;padding-left:1.1rem;color:var(--gray-1);font-size:.93rem;}
+.feature li{margin-bottom:.35rem;}
+
+/* ===== 时间线 / 资讯 ===== */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);}
+.timeline .item{position:relative;padding-bottom:1.6rem;}
+.timeline .item:last-child{padding-bottom:0;}
+.timeline .item::before{
+  content:"";position:absolute;left:-2.06rem;top:.45rem;width:.72rem;height:.72rem;
+  background:var(--accent);border-radius:50%;box-shadow:0 0 0 4px var(--accent-soft);
+}
+.timeline time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.5px;}
+.timeline h4{margin:.15rem 0 .3rem;color:var(--brand-dark);font-size:1rem;}
+.timeline p{font-size:.9rem;}
+
+/* ===== FAQ ===== */
+.faq{max-width:56rem;margin:0 auto;display:flex;flex-direction:column;gap:.8rem;}
+.faq-item{background:var(--card);border-radius:12px;box-shadow:var(--shadow);overflow:hidden;border:1px solid var(--line);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand-dark);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .icon{transition:transform .25s ease;color:var(--accent);font-weight:700;flex:0 0 auto;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;}
+.faq-a p{padding:0 1.2rem 1.1rem;font-size:.93rem;}
+
+/* ===== 评论/互动 ===== */
+.comment-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.4rem;}
+.comment-card h3{margin-bottom:1rem;}
+.comment{border-top:1px solid var(--line);padding:1rem 0;font-size:.92rem;}
+.comment:first-of-type{border-top:none;}
+.comment .who{font-weight:700;color:var(--brand-dark);font-size:.9rem;}
+.comment .who span{font-weight:400;color:var(--gray-2);font-size:.8rem;margin-left:.4rem;}
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;}
+.act{
+  cursor:pointer;border:1.5px solid var(--line);background:#fff;border-radius:9px;
+  padding:.42rem .85rem;font-family:inherit;font-size:.86rem;color:var(--gray-1);
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s ease;
+}
+.act:hover{border-color:var(--brand-light);color:var(--brand);}
+.act.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700;}
+
+/* ===== 投稿面板 ===== */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 70%);
+  color:#e9eef7;border-radius:20px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff;}
+.cta p{color:#cfdaeb;}
+.cta .btn-primary{background:var(--accent);box-shadow:0 6px 18px rgba(212,104,47,.4);}
+.cta .btn-primary:hover{background:#b9541f;}
+
+/* ===== 页脚 ===== */
+footer.site{background:#16233c;color:#aebbd1;padding:3rem 0 1.6rem;margin-top:2rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+footer.site h4{color:#fff;font-size:.98rem;margin-bottom:.9rem;}
+footer.site ul{list-style:none;}
+footer.site li{margin-bottom:.5rem;font-size:.88rem;}
+footer.site a{color:#aebbd1;}
+footer.site a:hover{color:#f0a878;}
+.foot-brand .logo{color:#fff;margin-bottom:.8rem;}
+.foot-brand p{color:#93a3bd;font-size:.86rem;}
+.foot-bottom{border-top:1px solid #263552;margin-top:2.2rem;padding-top:1.2rem;font-size:.8rem;color:#7f8fa9;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;}
+
+/* ===== Toast & Modal ===== */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:10px;
+  font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;
+  transition:all .28s ease;z-index:120;max-width:86vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(22,35,60,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:130;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);position:relative;
+}
+.modal h3{margin-bottom:.6rem;}
+.modal p{font-size:.92rem;}
+.modal .close{
+  position:absolute;top:.7rem;right:.8rem;background:none;border:none;
+  font-size:1.3rem;color:var(--gray-2);cursor:pointer;line-height:1;padding:.3rem;
+}
+.modal .close:hover{color:var(--accent);}
+
+#topBtn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(43,74,128,.4);opacity:0;pointer-events:none;
+  transition:all .25s ease;z-index:100;
+}
+#topBtn.show{opacity:1;pointer-events:auto;}
+#topBtn:hover{background:var(--accent);transform:translateY(-3px);}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .feature{grid-template-columns:1fr;gap:1.4rem;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  nav.mainnav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(30,36,48,.12);
+    display:none;padding:.6rem .8rem;
+  }
+  nav.mainnav.open{display:block;}
+  nav.mainnav ul{flex-direction:column;align-items:stretch;gap:.15rem;}
+  nav.mainnav a{display:block;padding:.65rem .8rem;}
+  .menu-toggle{display:inline-block;}
+  .nav-tools .btn-ghost{display:none;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .stats{margin-top:-2rem;padding:1.2rem;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .searchbox input{width:100%;max-width:none;}
+  .searchbox{width:100%;}
+  .foot-grid{grid-template-columns:1fr;}
+  .foot-bottom{flex-direction:column;}
+  .actions{gap:.45rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="51成年人漫画 首页">
+      <span class="logo-mark">51</span>51成年人漫画
+    </a>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">平台概览</a></li>
+        <li><a href="#works">精选漫画</a></li>
+        <li><a href="#topics">专题策划</a></li>
+        <li><a href="#news">行业动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#community">读者社区</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="btn btn-ghost" data-modal="shareModal">分享页面</button>
+      <a class="btn btn-primary" href="#works">开始阅读</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>51成年人漫画：为成年读者打造的都市情感漫画阅读空间</h1>
+        <p class="lead">51成年人漫画专注成年读者真正关心的题材——职场中的抉择、亲密关系里的分寸、都市生活的疲惫与温度。平台以高清条漫与精致页漫为主，配套作者专栏与读者讨论区，让每一次阅读都有回味。</p>
+        <div class="hero-tags">
+          <span>都市情感</span>
+          <span>职场成长</span>
+          <span>悬疑推理</span>
+          <span>原创连载</span>
+          <span>高清全彩</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览精选作品</a>
+          <button class="btn btn-ghost" data-modal="postModal">作者投稿入口</button>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="51成年人漫画平台主推都市情感漫画场景：夜色中的城市街区" loading="eager" width="900" height="675">
+        <figcaption class="cap"><strong>本季主推《夜色合伙人》</strong>都市情感 · 每周三、周六更新</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <div class="wrap">
+    <div class="stats" id="intro">
+      <div class="stats-grid">
+        <div><div class="num">1860+</div><div class="lbl">在架原创漫画</div></div>
+        <div><div class="num">32 万</div><div class="lbl">注册成年读者</div></div>
+        <div><div class="num">470 位</div><div class="lbl">签约漫画作者</div></div>
+        <div><div class="num">4.8 / 5</div><div class="lbl">读者综合评分</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 平台概览 -->
+  <section class="block">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Platform</span>
+        <h2>为什么成年读者愿意留在 51成年人漫画</h2>
+        <p>成年读者对漫画的需求早已超出“看得爽”。他们希望故事经得起推敲、人物有真实动机、情感表达有分寸感。51成年人漫画的编辑标准正是围绕这三点建立：先看剧本是否立得住，再看分镜是否服务于情绪，最后才谈画面精度。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb">
+            <span class="badge">内容标准</span>
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80" alt="51成年人漫画编剧工作场景：稿纸上整理故事结构" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>剧本先行，拒绝套路化</h3>
+            <p>每个连载项目在立项前都要经过三轮剧本评审，重点核查人物动机与情节逻辑，避免为冲突而冲突，让都市情感题材回到真实生活。</p>
+            <div class="meta"><span>编辑审核</span><span>三轮评审</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <span class="badge orange">阅读体验</span>
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=80" alt="读者使用设备阅读51成年人漫画高清条漫页面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>适配全端的阅读器</h3>
+            <p>条漫自动裁切、页漫双页模式、夜间护眼与字号调节一应俱全，通勤路上用手机，回家切到平板或电脑，进度自动同步。</p>
+            <div class="meta"><span>多端同步</span><span>护眼模式</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <span class="badge">社区氛围</span>
+            <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80" alt="51成年人漫画读者线下交流活动场景" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>理性讨论的读者社区</h3>
+            <p>作品页面下方按章节开放讨论区，围绕剧情走向与人物选择展开交流。编辑定期整理高质量长评，让好观点被更多人看见。</p>
+            <div class="meta"><span>章节讨论</span><span>长评精选</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选漫画 + 筛选 -->
+  <section class="block" id="works" style="background:#eef2f9;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Selected Works</span>
+        <h2>本季精选：6 部值得追更的原创漫画</h2>
+        <p>以下作品按题材归类，可点击标签快速筛选，或直接输入关键词查找你关心的故事类型与更新状态。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="题材筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="都市情感">都市情感</button>
+          <button class="chip" data-filter="职场成长">职场成长</button>
+          <button class="chip" data-filter="悬疑推理">悬疑推理</button>
+          <button class="chip" data-filter="现实生活">现实生活</button>
+        </div>
+        <div class="searchbox">
+          <label for="searchInput" style="position:absolute;left:-9999px;">搜索漫画</label>
+          <input id="searchInput" type="search" placeholder="搜索作品或关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card work" data-cat="都市情感">
+          <div class="thumb">
+            <span class="badge">连载中</span>
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80" alt="51成年人漫画《夜色合伙人》都市夜景封面插画" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>夜色合伙人</h3>
+            <p>两位合伙人在同一间小公司里共事三年，一个想把业务做大，一个只想按时下班。一次客户流失让两人不得不摊牌，也让隐藏的在意浮出水面。</p>
+            <div class="meta"><span>都市情感</span><span>更新至 62 话</span><span>9.4 分</span></div>
+          </div>
+        </article>
+        <article class="card work" data-cat="职场成长">
+          <div class="thumb">
+            <span class="badge orange">口碑佳作</span>
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt="51成年人漫画《第九会议室》职场办公场景插画" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>第九会议室</h3>
+            <p>空降的项目负责人与老员工之间的拉扯，写尽中层职场人的妥协与坚持。故事没有反派，只有立场不同的人在会议室里彼此试探。</p>
+            <div class="meta"><span>职场成长</span><span>更新至 48 话</span><span>9.2 分</span></div>
+          </div>
+        </article>
+        <article class="card work" data-cat="悬疑推理">
+          <div class="thumb">
+            <span class="badge">烧脑</span>
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80" alt="51成年人漫画《雨夜档案》悬疑气氛封面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>雨夜档案</h3>
+            <p>一份被封存十年的旧档案重新出现，牵出整条街的秘密。推理线扎实，人物动机层层递进，适合喜欢慢慢拼图的读者。</p>
+            <div class="meta"><span>悬疑推理</span><span>更新至 35 话</span><span>9.5 分</span></div>
+          </div>
+        </article>
+        <article class="card work" data-cat="现实生活">
+          <div class="thumb">
+            <span class="badge orange">生活流</span>
+            <img src="https://images.unsplash.com/photo-1493770348161-369560ae357d?auto=format&fit=crop&w=800&q=80" alt="51成年人漫画《凌晨四点的面包房》温暖生活场景" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>凌晨四点的面包房</h3>
+            <p>一间开在老小区门口的面包房，记录着熟客们的日常起落。没有戏剧化的转折，只有普通人认真生活的样子。</p>
+            <div class="meta"><span>现实生活</span><span>更新至 74 话</span><span>9.1 分</span></div>
+          </div>
+        </article>
+        <article class="card work" data-cat="都市情感">
+          <div class="thumb">
+            <span class="badge">新作</span>
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80" alt="51成年人漫画《春日回信》都市情感封面插画" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>春日回信</h3>
+            <p>两个多年未见的人在旧书市偶然重逢，从一封信开始重新认识彼此。节奏舒缓，对白讲究，适合慢读。</p>
+            <div class="meta"><span>都市情感</span><span>更新至 21 话</span><span>9.0 分</span></div>
+          </div>
+        </article>
+        <article class="card work" data-cat="职场成长">
+          <div class="thumb">
+            <span class="badge">完结</span>
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80" alt="51成年人漫画《提案之前》团队协作场景插画" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>提案之前</h3>
+            <p>已完结的职场群像短篇集，共 12 个独立故事，每个故事聚焦一次提案背后的取舍，读起来干脆利落。</p>
+            <div class="meta"><span>职场成长</span><span>全 12 话</span><span>9.3 分</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的作品，试试更换标签或缩短搜索关键词。</p>
+    </div>
+  </section>
+
+  <!-- 专题策划 -->
+  <section class="block" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Editorial</span>
+        <h2>专题策划：成年人的故事该怎么讲</h2>
+        <p>编辑团队每季度围绕一个母题策划专题，把题材相近的作品放在一起阅读，配上作者访谈与幕后分镜稿，帮读者看得更深入。</p>
+      </div>
+
+      <div class="feature" style="margin-bottom:1.6rem;">
+        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=900&q=80" alt="51成年人漫画专题《关系里的分寸》书页与手稿场景" loading="lazy" width="900" height="750">
+        <div>
+          <span class="tag">本季专题</span>
+          <h3>关系里的分寸：都市情感漫画的克制表达</h3>
+          <p>成年人之间的情感，往往不在大声表白里，而在一次次欲言又止中。本期专题挑选了《夜色合伙人》《春日回信》等作品，讨论漫画如何用留白、视线与沉默表达情感浓度。</p>
+          <ul>
+            <li>作者访谈：如何在不煽情的前提下让读者共情</li>
+            <li>幕后分镜：一场黄昏对话的九次修改</li>
+            <li>读者共读：三句话讲清你心里的“分寸感”</li>
+          </ul>
+          <div class="actions">
+            <button class="act" id="likeBtn" data-count="1284">♥ 点赞 <strong id="likeNum">1284</strong></button>
+            <button class="act" id="favBtn">☆ 收藏专题</button>
+            <button class="act" id="copyBtn">⧉ 复制链接</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="thumb">
+            <span class="badge">专题二</span>
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="51成年人漫画职场专题讨论场景" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>会议室里的成年人们</h3>
+            <p>职场题材之所以动人，是因为它把人性放进有限的空间里。《第九会议室》与《提案之前》提供了两种完全不同的写法：一个慢火熬煮，一个精炼如刀。</p>
+            <div class="meta"><span>职场成长</span><span>共 5 篇</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <span class="badge orange">专题三</span>
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=80" alt="51成年人漫画悬疑专题旧书店场景" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>线索要藏在哪里</h3>
+            <p>悬疑漫画的魅力在于公平——作者必须把所有线索摆在明面上。《雨夜档案》的作者分享了自己的分镜习惯：每个关键道具至少在前三话露脸一次。</p>
+            <div class="meta"><span>悬疑推理</span><span>共 4 篇</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行业动态 -->
+  <section class="block" id="news" style="background:#eef2f9;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Updates</span>
+        <h2>平台动态与更新日历</h2>
+        <p>连载更新、作者活动与功能迭代都会在这里同步，方便读者安排追更节奏。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="timeline">
+          <div class="item">
+            <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+            <h4>《夜色合伙人》进入第三季剧情</h4>
+            <p>第三季开启公司股权重组的支线，两位主角的合作关系将迎来重新定义，本周三更新第 63 话。</p>
+          </div>
+          <div class="item">
+            <time datetime="2026-11-24">2026 年 11 月 24 日</time>
+            <h4>阅读器新增“分镜朗读”辅助模式</h4>
+            <p>针对长时间阅读场景，新增画面分区高亮功能，减少漏看对话框的情况，移动端已全量上线。</p>
+          </div>
+          <div class="item">
+            <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+            <h4>作者见面会在三城举办</h4>
+            <p>《第九会议室》主创与读者面对面交流，现场公布新作筹备方向，相关幕后内容已整理进专题页。</p>
+          </div>
+        </div>
+        <div class="timeline">
+          <div class="item">
+            <time datetime="2026-11-08">2026 年 11 月 8 日</time>
+            <h4>《雨夜档案》原作小说联动上线</h4>
+            <p>小说版补充了漫画未展开的两条支线，读者可在作品页关联阅读，两个版本线索互相印证。</p>
+          </div>
+          <div class="item">
+            <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+            <h4>新作者扶持计划第三期开启</h4>
+            <p>面向有完整剧本能力的创作者，提供编辑一对一辅导与首页推荐位，投稿入口已开放。</p>
+          </div>
+          <div class="item">
+            <time datetime="2026-10-18">2026 年 10 月 18 日</time>
+            <h4>读者长评精选栏目改版</h4>
+            <p>长评将按题材归类展示，并增加作者回应入口，让有价值的讨论得到更长久的沉淀。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 读者社区 + 评论 -->
+  <section class="block" id="community">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Community</span>
+        <h2>读者社区：好故事值得被认真讨论</h2>
+        <p>在 51成年人漫画，评论区不是情绪宣泄场。我们鼓励围绕剧情、人物动机与分镜表达展开讨论，让每一次更新之后都有值得回看的交流。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="comment-card">
+          <h3>近期章节热评</h3>
+          <div class="comment">
+            <div class="who">林间有雾 <span>《夜色合伙人》第 62 话</span></div>
+            <p>这一话最妙的是两个人从头到尾没有一句重话，但每个眼神都在退让。成年人的疲惫写得太准确了。</p>
+          </div>
+          <div class="comment">
+            <div class="who">慢慢读 <span>《雨夜档案》第 35 话</span></div>
+            <p>回看第一话才发现，那把钥匙早在背景里出现过。作者埋线的耐心值得一个长篇表扬。</p>
+          </div>
+          <div class="comment">
+            <div class="who">周三不加班 <span>《第九会议室》第 48 话</span></div>
+            <p>没有反派这件事太真实了，工作里大部分的难来自立场不同，而不是有人天生想为难你。</p>
+          </div>
+          <div class="actions">
+            <button class="act" id="expandComments">展开更多评论</button>
+            <button class="act" data-modal="reportModal">举报不友善内容</button>
+          </div>
+        </div>
+        <div class="comment-card">
+          <h3>编辑推荐语</h3>
+          <p>编辑部每周会挑出三条有见地的读者评论，附在作品页面顶部。以下为本周精选摘录：</p>
+          <div class="comment">
+            <div class="who">江城读者 <span>精选 · 都市情感</span></div>
+            <p>“好的都市情感漫画不会告诉你该怎么做，只会让你在人物身上看到自己犹豫的那一刻。”</p>
+          </div>
+          <div class="comment">
+            <div class="who">夜航船 <span>精选 · 悬疑推理</span></div>
+            <p>“推理的乐趣来自公平，作者把答案摊开给所有人看，只是我们当时没注意到。”</p>
+          </div>
+          <div class="actions">
+            <button class="act" id="shareBtn">↗ 分享社区页</button>
+            <button class="act" data-modal="reportModal">意见反馈</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" style="background:#eef2f9;">
+    <div class="wrap">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center;">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于 51成年人漫画的常见问题</h2>
+        <p>如果你刚开始使用平台，下面这些回答也许能帮你更快上手。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">51成年人漫画适合什么样的读者？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>平台面向成年读者，内容以都市情感、职场成长、悬疑推理与现实生活题材为主，强调人物动机的合理性与情感表达的分寸，适合希望读到成熟叙事的读者。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">阅读需要付费吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>大部分连载作品前若干话可免费阅读，后续章节按平台规则解锁。注册读者可同步书架与阅读进度，专题与作者访谈内容全部免费开放。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向 51成年人漫画投稿？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>点击页面中的“作者投稿入口”，填写作品名称、题材与简介即可提交。编辑会在十个工作日内反馈初审意见，通过后进入剧本与分镜的双向打磨阶段。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">更新频率是怎样的？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>不同作品节奏不同，主流连载多为每周两更或每周一更，更新日历集中在页面“平台动态”板块，读者也可以在小书架中订阅更新提醒。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">阅读进度会同步到其他设备吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>登录同一账号后，手机、平板与电脑端的阅读进度和书架会自动同步，切换设备时从上次停留的页面继续即可。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="block">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把你的故事交给 51成年人漫画</h2>
+          <p>如果你手上有完整的剧本与清晰的人物设定，欢迎提交投稿。我们更看重故事的内核与表达的分寸，而不是画面风格的统一模板。编辑团队会陪你一起把想法打磨成可以连载的作品。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.8rem;">
+          <button class="btn btn-primary" data-modal="postModal">打开投稿表单</button>
+          <a class="btn btn-ghost" href="#works" style="color:#fff;border-color:rgba(255,255,255,.6);">先看看精选作品</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="logo-mark">51</span>51成年人漫画</div>
+        <p>专注成年读者的都市情感与职场成长漫画平台，坚持剧本先行、克制表达，让好故事被认真读完。</p>
+      </div>
+      <div>
+        <h4>阅读</h4>
+        <ul>
+          <li><a href="#works">精选漫画</a></li>
+          <li><a href="#topics">专题策划</a></li>
+          <li><a href="#news">更新日历</a></li>
+          <li><a href="#community">读者社区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#intro">平台概览</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#" data-modal="postModal">作者投稿</a></li>
+          <li><a href="#" data-modal="reportModal">意见反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>题材</h4>
+        <ul>
+          <li><a href="#works">都市情感漫画</a></li>
+          <li><a href="#works">职场成长漫画</a></li>
+          <li><a href="#works">悬疑推理漫画</a></li>
+          <li><a href="#works">现实生活漫画</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 51成年人漫画 · 面向成年读者的原创漫画阅读平台</span>
+      <span>内容均为原创连载，转载请注明出处</span>
+    </div>
+  </div>
+</footer>
+
+<button id="topBtn" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="postModal" role="dialog" aria-modal="true" aria-labelledby="postModalTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="postModalTitle">作者投稿入口</h3>
+    <p>请准备好作品名称、题材方向与一句话简介。提交后编辑会在十个工作日内回复初审意见。当前为演示表单，填写后点击提交即可查看反馈提示。</p>
+    <div style="margin-top:1rem;display:flex;flex-direction:column;gap:.6rem;">
+      <input type="text" placeholder="作品名称" style="padding:.55rem .8rem;border:1.5px solid var(--line);border-radius:9px;font-family:inherit;">
+      <input type="text" placeholder="题材方向，如：都市情感" style="padding:.55rem .8rem;border:1.5px solid var(--line);border-radius:9px;font-family:inherit;">
+      <button class="btn btn-primary" style="margin-top:.3rem;" data-submit>提交投稿意向</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="reportModalTitle">意见反馈</h3>
+    <p>我们重视每一条反馈。请简述你遇到的问题，包括页面位置、具体描述与你期望的处理方式。</p>
+    <button class="btn btn-primary" style="margin-top:1rem;" data-submit>提交反馈</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareModalTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="shareModalTitle">分享 51成年人漫画</h3>
+    <p>把页面链接分享给同样喜欢都市情感漫画的朋友，一起追更《夜色合伙人》与《雨夜档案》。</p>
+    <div style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;">
+      <button class="act" id="shareCopy">复制页面链接</button>
+      <button class="act" data-close>稍后再说</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainnav = document.getElementById('mainnav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '×' : '☰';
+  });
+  mainnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainnav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+      mainnav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* ---------- 弹窗 ---------- */
+  var masks = document.querySelectorAll('.modal-mask');
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.add('show'); }
+  }
+  function closeAll(){
+    masks.forEach(function(m){ m.classList.remove('show'); });
+  }
+  document.querySelectorAll('[data-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      e.preventDefault();
+      openModal(btn.getAttribute('data-modal'));
+    });
+  });
+  masks.forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask){ closeAll(); }
+    });
+    mask.querySelectorAll('[data-close]').forEach(function(b){
+      b.addEventListener('click', closeAll);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ closeAll(); }
+  });
+  document.querySelectorAll('[data-submit]').forEach(function(b){
+    b.addEventListener('click', function(){
+      closeAll();
+      showToast('提交成功，编辑会尽快与你联系');
+    });
+  });
+
+  /* ---------- 作品筛选 + 搜索 ---------- */
+  var chips = document.querySelectorAll('#chips .chip');
+  var works = Array.prototype.slice.call(document.querySelectorAll('.work'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    works.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.innerText.toLowerCase();
+      var okCat = (currentFilter === 'all' || cat === currentFilter);
+      var okText = (!q || text.indexOf(q) !== -1);
+      var show = okCat && okText;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 ---------- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeNum = document.getElementById('likeNum');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    var n = parseInt(likeNum.textContent, 10);
+    if(!liked){
+      liked = true;
+      likeNum.textContent = n + 1;
+      likeBtn.classList.add('on');
+      showToast('已点赞本期专题');
+    }else{
+      liked = false;
+      likeNum.textContent = n - 1;
+      likeBtn.classList.remove('on');
+      showToast('已取消点赞');
+    }
+  });
+
+  /* ---------- 收藏 ---------- */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏专题';
+    showToast(faved ? '专题已加入收藏' : '已取消收藏');
+  });
+
+  /* ---------- 复制链接 ---------- */
+  function copyUrl(msg){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast(msg); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  }
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    copyUrl('链接已复制，欢迎分享');
+  });
+  document.getElementById('shareCopy').addEventListener('click', function(){
+    copyUrl('页面链接已复制');
+    closeAll();
+  });
+
+  /* ---------- 分享提示 ---------- */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    shareBtn.classList.add('on');
+    shareBtn.textContent = '↗ 已生成分享提示';
+    showToast('分享提示已生成，可复制页面链接发给朋友');
+    setTimeout(function(){
+      shareBtn.classList.remove('on');
+      shareBtn.textContent = '↗ 分享社区页';
+    }, 2600);
+  });
+
+  /* ---------- 展开评论 ---------- */
+  var moreComments = [
+    { who:'安静的读者', book:'《春日回信》第 21 话', text:'节奏慢但不拖沓，两个人在旧书市的重逢写得很有呼吸感。' },
+    { who:'半杯咖啡', book:'《凌晨四点的面包房》第 74 话', text:'每一话都是小事，但合起来就是一段真实的生活。' },
+    { who:'对面楼顶', book:'《提案之前》全 12 话', text:'短篇集的好处是可以随时翻，每一篇都能独立成立。' }
+  ];
+  var expandBtn = document.getElementById('expandComments');
+  var expanded = false;
+  expandBtn.addEventListener('click', function(){
+    var container = expandBtn.closest('.comment-card');
+    if(!expanded){
+      moreComments.forEach(function(c){
+        var div = document.createElement('div');
+        div.className = 'comment';
+        var who = document.createElement('div');
+        who.className = 'who';
+        who.innerHTML = c.who + ' <span>' + c.book + '</span>';
+        var p = document.createElement('p');
+        p.textContent = c.text;
+        div.appendChild(who);
+        div.appendChild(p);
+        container.insertBefore(div, expandBtn.parentNode);
+      });
+      expanded = true;
+      expandBtn.textContent = '收起多余评论';
+      showToast('已展开更多读者评论');
+    }else{
+      container.querySelectorAll('.comment').forEach(function(c, i){
+        if(i >= 3){ c.remove(); }
+      });
+      expanded = false;
+      expandBtn.textContent = '展开更多评论';
+      showToast('已收起评论');
+    }
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ topBtn.classList.add('show'); }
+    else{ topBtn.classList.remove('show'); }
+  }, { passive:true });
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+})();
+</script>
+</body>
+</html>
